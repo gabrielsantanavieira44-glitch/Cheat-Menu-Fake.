@@ -1,6 +1,6 @@
 import time
 
-ativados = []  # Cheats falsos ativados
+ativados = []  # cheats falsos ativados
 
 def loading():
     print("carregando.")
@@ -12,38 +12,38 @@ def loading():
 
 def aimlock():
     loading()
-    print("AimLock ativado!")
-    ativados.append("AimLock")
+    print("aimlock ativado!")
+    ativados.append("aimlock")
 
 def noclip():
     loading()
-    print("NoClip ativado!")
-    ativados.append("NoClip")
+    print("noclip ativado!")
+    ativados.append("noclip")
 
 def esp():
     loading()
-    print("Esp ativado!")
-    ativados.append("Esp")
+    print("esp ativado!")
+    ativados.append("esp")
 
 while True:
-    print("\n--Cheat Menu--")
-    print("1: Aimlock")
-    print("2: Noclip")
-    print("3: Esp")
-    print("4: Mostrar Cheats Ativados")
-    print("0: Sair")
+    print("\n-- cheat menu --")
+    print("1: aimlock")
+    print("2: noclip")
+    print("3: esp")
+    print("4: mostrar cheats ativados")
+    print("0: sair")
 
-    c = input("Escolha: ") #escolha do Cheat menu
+    c = input("escolha: ")
 
-    if cheat == "1":
+    if c == "1":
         aimlock()
-    elif cheat == "2":
+    elif c == "2":
         noclip()
-    elif cheat == "3":
+    elif c == "3":
         esp()
-    elif cheat == "4":
+    elif c == "4":
         print(ativados)
-    elif cheat == "0":
+    elif c == "0":
         print("saindo...")
         break
     else:
